@@ -1,0 +1,5 @@
+{
+  "name": "Study Room",
+  "description": "A customizable Pomodoro timer to help students focus and manage their study sessions effectively. Change backgrounds, fonts, and sounds to create your perfect study environment.",
+  "requestFramePermissions": []
+}
